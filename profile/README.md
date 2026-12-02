@@ -14,6 +14,7 @@
   <a href="https://www.photonengine.com">Website</a> ·
   <a href="https://doc.photonengine.com">Docs</a> ·
   <a href="https://www.photonengine.com/sdks">SDKs</a> ·
+  <a href="#samples"><strong>Samples</strong></a> ·
   <a href="https://dashboard.photonengine.com">Dashboard</a> ·
   <a href="https://dashboard.photonengine.com/discord/joinphotonengine">Discord</a>
 </p>
@@ -40,20 +41,25 @@ Photon is built by Exit Games in Hamburg, Germany. Our SDKs connect games and re
 
 [Gaming Circle](https://www.photonengine.com/gaming) and [Industries Circle](https://www.photonengine.com/industries) memberships add premium support, extra samples and Photon Server.
 
+## Samples
+
+Open-source game and technical samples you can clone, run and build on.
+
+| | All | Game samples | Technical samples |
+| --- | --- | --- | --- |
+| **All products** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:sample&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:tech-sample&type=repositories) |
+| **Fusion for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:tech-sample&type=repositories) |
+| **Quantum for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:tech-sample&type=repositories) |
+<!--
+| **Fusion for Godot** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:tech-sample&type=repositories) |
+| **Fusion for Unreal** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:tech-sample&type=repositories) |
+-->
+
 ## Get started
 
 1. [Create an account](https://dashboard.photonengine.com/account/signup) and an App ID in the dashboard.
 2. [Download the SDK](https://www.photonengine.com/sdks) for your product and engine.
-3. Follow the product's introduction in the [docs](https://doc.photonengine.com).
-
-## Samples
-
-- **Fusion for Unity:** [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity&type=repositories) · [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:game-sample&type=repositories) · [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:tech-sample&type=repositories)
-- **Quantum for Unity:** [All samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity&type=repositories) · [Game samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:game-sample&type=repositories) · [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:tech-sample&type=repositories)
-<!--
-- **Fusion for Godot:** [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot&type=repositories) · [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:game-sample&type=repositories) · [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:tech-sample&type=repositories)
-- **Fusion for Unreal:** [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal&type=repositories) · [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:game-sample&type=repositories) · [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:tech-sample&type=repositories)
--->
+3. Follow the product's introduction in the [docs](https://doc.photonengine.com), or start from one of the [samples](#samples).
 
 ## Stay in touch
 
