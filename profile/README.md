@@ -26,7 +26,7 @@ Photon is built by Exit Games in Hamburg, Germany. Our SDKs connect games and re
 ## Products
 
 | Product | What it does | Platforms | Docs |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | **Fusion for Unity** | State-synchronization netcode with [shared authority, client host or dedicated server](https://doc.photonengine.com/fusion/current/fusion-choose) topologies, plus single-player | Unity | [Fusion 2](https://doc.photonengine.com/fusion/v2/fusion-intro) |
 | **Fusion for Unreal** | Fusion 3 netcode with shared authority on the Photon Cloud | Unreal Engine 5.4+ | [Fusion 3](https://doc.photonengine.com/fusion-unreal/current/fusion-intro) |
 | **Fusion for Godot** | Fusion 3 netcode with shared authority or client/server topologies | Godot 4.6+ | [Shared authority](https://doc.photonengine.com/fusion-godot/v3-shared-authority/fusion-intro), [Client/server](https://doc.photonengine.com/fusion-godot/v3-client-server/fusion-intro) |
@@ -43,16 +43,16 @@ Photon is built by Exit Games in Hamburg, Germany. Our SDKs connect games and re
 
 ## Samples
 
-Open-source game and technical samples you can clone, run and build on.
+Open-source game, technical and industries samples you can clone, run and build on.
 
-| | All | Game samples | Technical samples |
-| --- | --- | --- | --- |
-| **All products** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:sample&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:tech-sample&type=repositories) |
-| **Fusion for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:tech-sample&type=repositories) |
-| **Quantum for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:tech-sample&type=repositories) |
+| | All | Game samples | Technical samples | Industries samples |
+| --- | --- | --- | --- | --- |
+| **All products** | | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:technical-sample&type=repositories) | [Industries samples](https://github.com/search?q=org:PhotonEngine+topic:industries-sample&type=repositories) |
+| **Fusion for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:technical-sample&type=repositories) | [Industries samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unity+topic:industries-sample&type=repositories) |
+| **Quantum for Unity** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:technical-sample&type=repositories) | [Industries samples](https://github.com/search?q=org:PhotonEngine+topic:quantum+topic:unity+topic:industries-sample&type=repositories) |
 <!--
-| **Fusion for Godot** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:tech-sample&type=repositories) |
-| **Fusion for Unreal** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:tech-sample&type=repositories) |
+| **Fusion for Godot** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:technical-sample&type=repositories) | [Industries samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:godot+topic:industries-sample&type=repositories) |
+| **Fusion for Unreal** | [All samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal&type=repositories) | [Game samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:game-sample&type=repositories) | [Technical samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:technical-sample&type=repositories) | [Industries samples](https://github.com/search?q=org:PhotonEngine+topic:fusion+topic:unreal+topic:industries-sample&type=repositories) |
 -->
 
 ## Get started
