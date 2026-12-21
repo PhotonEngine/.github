@@ -27,10 +27,10 @@ Photon is built by Exit Games in Hamburg, Germany. Our SDKs connect games and re
 
 | Product | What it does | Platforms | Docs |
 | --- | --- | --- | --- |
-| **Fusion for Unity** | State-synchronization netcode with [shared authority, client host or dedicated server](https://doc.photonengine.com/fusion/current/fusion-choose) topologies, plus single-player | Unity | [Fusion 2](https://doc.photonengine.com/fusion/v2/fusion-intro) |
-| **Fusion for Unreal** | Fusion 3 netcode with shared authority on the Photon Cloud | Unreal Engine 5.4+ | [Fusion 3](https://doc.photonengine.com/fusion-unreal/current/fusion-intro) |
-| **Fusion for Godot** | Fusion 3 netcode with shared authority or client/server topologies | Godot 4.6+ | [Shared authority](https://doc.photonengine.com/fusion-godot/v3-shared-authority/fusion-intro), [Client/server](https://doc.photonengine.com/fusion-godot/v3-client-server/fusion-intro) |
-| **Fusion for Web** | Fusion 3 netcode for multiplayer web games that run in the browser | Web | [Fusion 3](https://doc.photonengine.com/fusion-web/v3/fusion-intro) |
+| **Fusion for Unity** | State-synchronization netcode with [shared authority, client host or dedicated server](https://doc.photonengine.com/fusion/current/fusion-choose) topologies, plus single-player | Unity | [Fusion Unity](https://doc.photonengine.com/fusion/v2/fusion-intro) |
+| **Fusion for Unreal** | Fusion 3 netcode with shared authority on the Photon Cloud | Unreal Engine 5.4+ | [Fusio Unreal](https://doc.photonengine.com/fusion-unreal/current/fusion-intro) |
+| **Fusion for Godot** | Fusion 3 netcode with shared authority or client/server topologies | Godot 4.6+ | [Fusion Godot - Shared](https://doc.photonengine.com/fusion-godot/v3-shared-authority/fusion-intro), [Fusion Godot - Client](https://doc.photonengine.com/fusion-godot/v3-client-server/fusion-intro) |
+| **Fusion for Web** | Fusion 3 netcode for multiplayer web games that run in the browser | Web | [Fusion Web](https://doc.photonengine.com/fusion-web/v3/fusion-intro) |
 | **Quantum 3** | Deterministic engine with rollback and cheat resistance and no netcode to write | Unity | [Quantum 3](https://doc.photonengine.com/quantum/v3/quantum-intro) |
 | **Realtime** | Low-level Photon Cloud SDK for matchmaking, rooms and relay. Fusion and Quantum are built on it. | Unity, Unreal, .NET, C++, JavaScript | [Realtime 5](https://doc.photonengine.com/realtime/v5/realtime-intro), [Realtime Core 6](https://doc.photonengine.com/realtime-core/v6/realtime-core-intro) (C++) |
 | **Chat** | In-game chat and messaging with channels, private messages, friend status and history | Unity, Unreal, .NET, C++, JavaScript | [Chat](https://doc.photonengine.com/chat/current/getting-started/chat-intro) |
